@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: x-l9bi7e
+    env: python
+    plan: free
+    region: oregon
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app -c gunicorn_conf.py
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: KEEPALIVE_INTERVAL
+        value: "60"
+      - key: AUTO_STOP_MINUTES
+        value: "30"

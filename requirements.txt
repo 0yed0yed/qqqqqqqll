@@ -1,0 +1,9 @@
+flask>=2.3.0
+gunicorn>=21.0.0
+requests
+urllib3
+pycryptodome
+cryptography
+protobuf
+protobuf-decoder
+PyJWT
